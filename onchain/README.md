@@ -1,0 +1,49 @@
+# 🪙 On-chain & crypto quant
+
+Crypto markets run 24/7, publish their order books and transactions openly, and have instruments that don't exist elsewhere (perpetual swaps, AMMs, on-chain prediction markets). That makes them the best playground for a new quant, and the easiest place to blow up.
+
+| Page | What's inside |
+|---|---|
+| [🔄 DeFi & AMMs](defi-and-amms.md) | How automated market makers price trades, impermanent loss, LPing as short volatility, MEV |
+| [🔎 On-chain data](onchain-data.md) | What you can measure on-chain, free sources, which signals have any evidence |
+| [🎲 Prediction markets](prediction-markets.md) | Polymarket & Kalshi: prices as probabilities, calibration, sizing |
+
+## Crypto strategies in the library
+
+- [Crypto trend following](../strategies/crypto/crypto-trend-following.md) (with [runnable code](../code/strategies/crypto_trend.py))
+- [Crypto factors: size & momentum](../strategies/crypto/crypto-cross-sectional-factors.md)
+- [Funding-rate carry / cash-and-carry basis](../strategies/crypto/funding-rate-basis.md)
+- [Market making](../strategies/market-microstructure/market-making.md) · [Order-book imbalance](../strategies/market-microstructure/order-book-imbalance.md) · [Prediction-market mispricing](../strategies/market-microstructure/prediction-market-mispricing.md)
+
+## How crypto is different (read before trading)
+
+| Difference | What it means for you |
+|---|---|
+| 24/7 markets | Annualise with 365 days; gaps happen on weekends too; you need automation or limits |
+| Volatility 3–5× stocks | Position sizes must be much smaller for the same risk |
+| Perpetual swaps + funding | Leverage is easy and liquidation is automatic, so your stop may be the exchange's liquidation engine |
+| Exchange / counterparty risk | Mt. Gox, FTX: your edge means nothing if the venue fails. Spread across venues, withdraw profits |
+| Survivorship bias is extreme | Thousands of dead coins vanish from today's lists |
+| Smart-contract risk | DeFi code can be exploited; audits reduce but don't remove risk |
+| Data quality varies | Wash trading and fake volume on some venues: use reputable exchanges' data |
+
+## Grok Bot tools for crypto
+
+- Data: [CoinGecko](https://www.coingecko.com/en/api) · [DexPaprika](https://dexpaprika.com/) · [Bitquery](https://bitquery.io/) · [DefiLlama](https://defillama.com/)
+- Venues: [CCXT](https://github.com/ccxt/ccxt) (100+ exchanges) · [Hyperliquid](https://hyperliquid.xyz/) · [OKX](https://www.okx.com/) · [Binance](https://www.binance.com/) · [Kraken](https://www.kraken.com/) · [Coinbase](https://www.coinbase.com/)
+- On its cloud computer, Grok Bot can install CCXT and run it against exchange testnets. Paper or testnet first, never live keys.
+- Whales and smart money: ask Grok Bot to search X, and treat what it finds as opinion, not a signal.
+
+[▶ Ask Grok](https://grok.com/?q=I%27m%20a%20crypto%20trader%20who%20wants%20to%20become%20systematic.%20Give%20me%20a%204-week%20plan%20to%20learn%20crypto%20quant%3A%20week%201%20data%20and%20returns%2C%20week%202%20trend%20and%20volatility%20sizing%2C%20week%203%20funding%20and%20basis%20trades%2C%20week%204%20risk%20and%20exchange%20safety.%20For%20each%20week%20list%20concepts%2C%20a%20Python%20mini-project%20using%20ccxt%20or%20free%20data%2C%20and%20one%20common%20mistake%20to%20avoid.)
+
+---
+
+<div align="center">
+
+**[🗺️ Learning map](../learning-map/README.md)** · **[🏠 Home](../README.md)** · **[📈 Strategies](../strategies/README.md)** · **[🤖 Grok Bot for trading](../grokbot/README.md)**
+
+[![Follow @51bodila](https://img.shields.io/badge/Follow-@51bodila-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=51bodila) [![Star](https://img.shields.io/github/stars/51bodila/awesome-grokbot-trading?style=flat-square&label=Star&logo=github)](https://github.com/51bodila/awesome-grokbot-trading)
+
+<sub>Made by <a href="https://x.com/51bodila">@51bodila</a> · educational only, not financial advice</sub>
+
+</div>

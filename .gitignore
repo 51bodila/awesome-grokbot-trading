@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.png
+data/
+results/
+.DS_Store
+.ipynb_checkpoints/
+
+!assets/*.png
+
+# desk runtime
+desk/.desk-demo/
+.desk-demo/
+desk/desk.yaml
+desk/.desk/
+*.egg-info/
+.pytest_cache/
