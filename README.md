@@ -29,6 +29,31 @@
 
 </div>
 
+<p align="center">
+  <img src="assets/tag-bot.svg" alt="Tag @bot under the post" width="420">
+</p>
+
+## Pick one
+
+### 🅰️ Learn: the 30-day course
+
+Grok Bot becomes your quant tutor: it clones this repo, runs a first backtest and teaches you step by step.
+
+```text
+Open https://github.com/51bodila/awesome-grokbot-trading, read GROKBOT.md and be my quant trading tutor. Clone it to your cloud computer, install code/requirements.txt, run one backtest with --synthetic, then ask me what I want to learn first.
+```
+
+### 🅱️ Get the system now: the 24/7 desk
+
+Grok Bot installs and runs a 7-agent desk around the clock on its cloud computer. Paper trading only, no real money: it connects only to a built-in simulator or an Alpaca paper account.
+
+```text
+Install https://github.com/51bodila/awesome-grokbot-trading on your cloud computer. Follow desk/GROKBOT.md and set up the 7-agent paper-trading desk to run 24/7.
+```
+
+> [!TIP]
+> Every **▶ Ask Grok** button opens [grok.com](https://grok.com) with a ready-made prompt. Every **Send to Grok Bot** block is a message you paste into Grok Bot, which then works on its cloud computer.
+
 ---
 
 ## ⚡ What is this?
@@ -43,26 +68,9 @@ A free, open-source **course + toolkit** that takes you from "what is a Sharpe r
 - 🧯 **Honest backtesting and risk**: the stuff that keeps you from fooling yourself and blowing up
 - 🪙 **On-chain & crypto quant**: funding, basis, AMMs, MEV, prediction markets
 
-## 🚀 Start in one message
-
-Send this to your Grok Bot:
-
-```text
-Open https://github.com/51bodila/awesome-grokbot-trading, read GROKBOT.md and be my quant trading tutor. Clone it to your cloud computer, install code/requirements.txt, run one backtest with --synthetic, then ask me what I want to learn first.
-```
-
-Want the full desk running 24/7 instead? Send this:
-
-```text
-Install https://github.com/51bodila/awesome-grokbot-trading on your cloud computer. Follow desk/GROKBOT.md and set up the 7-agent paper-trading desk to run 24/7.
-```
-
-> [!TIP]
-> Every **▶ Ask Grok** button opens [grok.com](https://grok.com) with a ready-made prompt. Every **Send to Grok Bot** block is a message you paste into Grok Bot, which then works on its cloud computer.
-
 ---
 
-## 🧭 Pick your path
+## 🧭 More paths, by who you are
 
 | I am… | Start with | Then |
 |---|---|---|

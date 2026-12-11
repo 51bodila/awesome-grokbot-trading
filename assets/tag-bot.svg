@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="112" viewBox="0 0 560 112" role="img" aria-label="Tag @bot under the post">
+  <title>Tag @bot under the post</title>
+  <rect x="1" y="1" width="558" height="110" rx="14" fill="#fbfaf7"/>
+  <!-- highlighter under @bot -->
+  <path d="M158 70 C 184 67, 214 67, 240 69" stroke="#7fd8a6" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.75"/>
+  <text x="280" y="66" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#1F1E1D">Tag <tspan fill="#1f6f4a" font-weight="bold">@bot</tspan> under the post</text>
+  <!-- hand-drawn red loop -->
+  <path d="M40 58 C 42 24, 200 12, 300 15 C 410 18, 524 28, 522 56 C 520 86, 400 97, 280 96 C 160 95, 34 90, 36 61 C 38 44, 82 31, 142 25"
+        stroke="#e5484d" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
